@@ -5,7 +5,7 @@ The story above describes the failure detection via Contract declaration discrep
 
 In the case above the conversation should happen between the owners of these two systems: "app1" and "db1". They can reach one of 2 agreements:
 
-  a) "app1" will be tested to work with the new version of "db1" or updated to work with the new version of "db1", or
-  b) "db1" will be tested to be backward compatible with the current version of "app1"
+1. "app1" will be tested to work with the new version of "db1" or updated to work with the new version of "db1", or
+1. "db1" will be tested to be backward compatible with the current version of "app1"
 
 After the resolution is found, then either the manifest of "db1" or a manifest of "app1" will be updated. This will allow the system to properly reconcile the graph. Then the deploys will resume.
