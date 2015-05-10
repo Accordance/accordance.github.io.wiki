@@ -1,6 +1,3 @@
-BoM (Bill Of Materials)
-=======================
-
 Each application has a BoM (Bill-of-Material) manifest attached to it’s artifact. The BoM file, in it’s simple form, look like this:
 
 ```json
