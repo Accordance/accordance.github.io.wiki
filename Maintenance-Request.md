@@ -1,0 +1,1 @@
+Standard systems, managing maintenance requests, should be integrated with Janus to provide information about the planned and ongoing changes in the environments.
