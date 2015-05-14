@@ -1,0 +1,1 @@
+Each "change" in the system can (and should) provide more information about what has changed and the status of the change.
