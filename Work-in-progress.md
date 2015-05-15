@@ -1,0 +1,1 @@
+1. Integration with Argus for real-time dependencies detection (https://github.com/ContainerSolutions/argus-gephi-connector)
